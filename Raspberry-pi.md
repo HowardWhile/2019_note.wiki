@@ -1,5 +1,5 @@
 # Raspberry Pi
-
+---
 - [Raspberry Pi](#raspberry-pi)
     + [設定頁面](#----)
     + [遠端](#--)
@@ -7,12 +7,11 @@
     + [製作.Desktop的方法](#--desktop---)
     + [開機執行程式](#------)
     + [安裝Visual Studio Code](#--visual-studio-code)
-- [[Home](./Home.md)](#-home---homemd-)
+- [[Home](./Home)](#-home---home-)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-
-
+---
 ### 設定頁面
 
 林林總總的設定，包含要不要開起圖形化桌面、攝影機到語言語系都可以到前往**Application menu-->Preferences-->Raspberry Pi Configuration**找找
@@ -181,5 +180,5 @@ curl -L https://code.headmelted.com/installers/apt.sh | sudo bash
 
 
 
-# [Home](./Home.md)
+# [Home](./Home)
 
