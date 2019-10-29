@@ -1,6 +1,11 @@
 # Typora
 
-[TOC]
+- [Typora](#typora)
+    + [插入圖片的設定](#-------)
+- [[Home](./Home.md)](#-home---homemd-)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 
 
