@@ -2,7 +2,7 @@
 
 我把2019年的筆記通通放在這裡
 
-[Typora](./Typora.md)
+[Typora](./Typora)
 
 [Turtlebot3](./Turtlebot3)
 
@@ -16,19 +16,19 @@
 
 [Drone](./Drone)
 
-[Node-Red](./NodeRed.md)
+[Node-Red](./NodeRed)
 
 ---
 
-[Git開始](./Git_00.md)
+[Git開始](./Git_00)
 
 [Git提交](./Git_01_commit)
 
-[Git版本切換](./Git_02_checkout.md)
+[Git版本切換](./Git_02_checkout)
 
-[Git多工](./Git_03_merge.md)
+[Git多工](./Git_03_merge)
 
-[Git疑難雜症](./Git.md)
+[Git疑難雜症](./Git)
 
 ---
 
