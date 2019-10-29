@@ -1,17 +1,7 @@
 # Raspberry Pi
----
-- [Raspberry Pi](#raspberry-pi)
-    + [設定頁面](#----)
-    + [遠端](#--)
-    + [如何將Raspberry Pi切換成無線基地台](#---raspberry-pi--------)
-    + [製作.Desktop的方法](#--desktop---)
-    + [開機執行程式](#------)
-    + [安裝Visual Studio Code](#--visual-studio-code)
-- [[Home](./Home)](#-home---home-)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+[TOC]
 
----
 ### 設定頁面
 
 林林總總的設定，包含要不要開起圖形化桌面、攝影機到語言語系都可以到前往**Application menu-->Preferences-->Raspberry Pi Configuration**找找

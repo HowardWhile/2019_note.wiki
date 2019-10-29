@@ -1,12 +1,7 @@
 # Typora
----
-- [Typora](#typora)
-    + [插入圖片的設定](#-------)
-- [[Home](./Home)](#-home---home-)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+[TOC]
 
----
 ### 插入圖片的設定
 
 工具列 > 檔案 > 偏好設定 > 圖片

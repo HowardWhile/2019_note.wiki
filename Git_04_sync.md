@@ -32,5 +32,5 @@ git clone --bare
 
  https://blog.csdn.net/stupid56862/article/details/80708811 
 
-# [Home](./Home.md)
+# [Home](./Home)
 

@@ -142,7 +142,7 @@ Message欄位的字體會是粗體
 
 ---
 
-# [Next - Git多工](./Git_03_merge.md)
+# [Next - Git多工](./Git_03_merge)
 
-# [Home](./Home.md)
+# [Home](./Home)
 

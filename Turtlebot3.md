@@ -1,15 +1,7 @@
 # Turtlebot3
----
-- [Turtlebot3](#turtlebot3)
-    + [組裝](#--)
-    + [ROS更新跳錯誤](#ros-----)
-    + [Raspberry PI 時間同步問題](#raspberry-pi-------)
-    + [使用Cartographer](#--cartographer)
-- [[Home](./Home)](#-home---home-)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+[TOC]
 
----
 ### 組裝
 
 先將raspberry pi使用apt更新

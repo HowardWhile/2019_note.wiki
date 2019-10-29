@@ -91,7 +91,7 @@
 
 ---
 
-# [Next - Git版本切換](./Git_02_checkout.md)
+# [Next - Git版本切換](./Git_02_checkout)
 
-# [Home](./Home.md)
+# [Home](./Home)
 

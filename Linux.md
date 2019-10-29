@@ -1,8 +1,6 @@
----
-typora-root-url: ./
----
-
 # Linux
+
+[TOC]
 
 ### screen session
 
@@ -112,17 +110,6 @@ bash -c "sshpass -p emotion ssh ar@10.42.0.1"
 ![](./pic/Linux-002.png)
 
 
-
-
-
-
-
-
-
-
-
-
-
 ### 在command line 重複執行某個命令
 
 https://stackoverflow.com/questions/1289026/syntax-for-a-single-line-bash-infinite-while-loop
@@ -133,7 +120,7 @@ while true; do foo; sleep 2; done
 
 
 
-# [Home](./Home.md)
+# [Home](./Home)
 
 
 

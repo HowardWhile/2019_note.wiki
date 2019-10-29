@@ -1,10 +1,6 @@
----
-typora-root-url: ./
----
-
-
-
 # Drone
+
+[TOC]
 
 ### 模擬器
 
@@ -48,7 +44,5 @@ roslaunch hector_quadrotor_teleop xbox_controller.launch
 
 
 
-
-
-# [Home](./Home.md)
+# [Home](./Home)
 

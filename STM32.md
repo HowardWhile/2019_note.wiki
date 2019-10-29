@@ -1,12 +1,6 @@
----
-typora-root-url: ./
----
+# STM32
 
 [TOC]
-
-
-
-# STM32
 
 ## 在windwos透過makefile編譯出燒錄檔
 
@@ -221,4 +215,4 @@ FLASH (rx)      : ORIGIN = 0x8040000, LENGTH = 1024K
 C:\Users\<USERNAME>\STM32Cube\Repository\
 ```
 
-# [Home](./Home.md)
+# [Home](./Home)

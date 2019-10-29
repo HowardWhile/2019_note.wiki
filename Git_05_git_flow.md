@@ -60,5 +60,5 @@
 
 ---
 
-# [Home](./Home.md)
+# [Home](./Home)
 

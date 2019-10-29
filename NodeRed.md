@@ -1,10 +1,6 @@
----
-typora-root-url: ./
----
-
-
-
 # Node-Red
+
+[TOC]
 
 ### 一執行就當掉怎麼辦
 
@@ -14,7 +10,5 @@ v0.20 之後可以在執行指令加入 `--safe`，這樣NodeRed就會執行但�
 
 
 
-
-
-# [Home](./Home.md)
+# [Home](./Home)
 

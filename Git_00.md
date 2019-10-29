@@ -99,6 +99,6 @@ Start a local repo
 ![1571213676369](pic/Git/1571213676369.png)
 
 ----
-# [Next - Git提交](./Git_01_commit.md)
-# [Home](./Home.md)
+# [Next - Git提交](./Git_01_commit)
+# [Home](./Home)
 

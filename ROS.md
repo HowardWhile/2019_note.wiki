@@ -1,12 +1,8 @@
----
-typora-root-url: ./
----
-
-
+[TOC]
 
 # ROS
 
-### 直接安裝
+### 安裝pkg相依的程式
 
 ```shell
 rosdep install --from-paths src --ignore-src --rosdistro=kinetic
@@ -14,5 +10,5 @@ rosdep install --from-paths src --ignore-src --rosdistro=kinetic
 
 
 
-# [Home](./Home.md)
+# [Home](./Home)
 

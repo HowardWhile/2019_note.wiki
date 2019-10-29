@@ -1,10 +1,6 @@
----
-typora-root-url: ./
----
+# Ubuntu
 
 [TOC]
-
-# Ubuntu
 
 ### 沒有接螢幕的情況下遠端桌面的怪問題
 
@@ -276,7 +272,7 @@ https://stackoverflow.com/questions/46064433/cuda-home-path-for-tensorflow
 touch ~/Templates/"Untitled Document"
 ```
 
-# [Home](./Home.md)
+# [Home](./Home)
 
 
 

@@ -183,7 +183,7 @@
 
 ---
 
-# [Next - 版本同步](./Git_04_sync.md)
+# [Next - 版本同步](./Git_04_sync)
 
-# [Home](./Home.md)
+# [Home](./Home)
 
