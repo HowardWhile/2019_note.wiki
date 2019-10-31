@@ -215,4 +215,8 @@ FLASH (rx)      : ORIGIN = 0x8040000, LENGTH = 1024K
 C:\Users\<USERNAME>\STM32Cube\Repository\
 ```
 
+## FreeRTOS
+
+ https://www.youtube.com/watch?v=xQPOxOfhZlY 
+
 # [Home](./Home)
