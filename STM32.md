@@ -19,7 +19,7 @@ choco install gcc-arm-embedded
 
 到這步就可以使用終端機make出燒錄檔
 
-## TrueStudio (Eclipse)
+## TrueStudio or CubeIDE(Eclipse) 
 
 ### 習慣性的設定
 
@@ -33,7 +33,24 @@ choco install gcc-arm-embedded
 
   <https://www.youtube.com/watch?v=BwgPV3uKuzY>
 
-  其實只要複寫掉
+  其實只要像底下那樣複寫掉 `_write`
+
+  ```c++
+  /* USER CODE BEGIN PFP */
+  int _write(int file, char *ptr, int len)
+  {
+  	for (int i = 0; i < len; ++i)
+  	{
+  		ITM_SendChar(*ptr++);
+  	}
+  	return len;
+  }
+  /* USER CODE END PFP */
+  ```
+
+  SWV的視窗可以到這邊開啟
+
+  ![image-20191031160037933](pic/STM32/image-20191031160037933.png)
 
 - printf 浮點數
 
@@ -218,5 +235,11 @@ C:\Users\<USERNAME>\STM32Cube\Repository\
 ## FreeRTOS
 
  https://www.youtube.com/watch?v=xQPOxOfhZlY 
+
+### 有關基礎時間的警告訊息
+
+![image-20191031111941367](pic/STM32/image-20191031111941367.png)
+
+前往
 
 # [Home](./Home)
