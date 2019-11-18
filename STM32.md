@@ -236,10 +236,81 @@ C:\Users\<USERNAME>\STM32Cube\Repository\
 
  https://www.youtube.com/watch?v=xQPOxOfhZlY 
 
+ https://docs.aws.amazon.com/zh_tw/freertos-kernel/latest/dg/about.html 
+
 ### 有關基礎時間的警告訊息
 
 ![image-20191031111941367](pic/STM32/image-20191031111941367.png)
 
-前往
+將SYS中Timebase Source 從SysTick 換成其他的時鐘(例如TIM1)
+
+![image-20191104102123258](pic/STM32/image-20191104102123258.png)
+
+### 容易當機?
+
+把Task的Allocation屬性切換成Static會有改善...
+
+![image-20191104102613293](pic/STM32/image-20191104102613293.png)
+
+或是使用CMSIS_V1的FreeRTOS
+
+
+
+---
+
+### 任務的優先權
+
+- 同level數字大的優先執行
+
+---
+
+### CPU Usage
+
+ https://itw01.com/9F7WENX.html 
+
+- 先導入cpu_utils(.h .c)
+
+可以到stm32範例的資料夾裡翻出來，路徑是`C:\Users\<USERNAME>\STM32Cube\Repository\STM32Cube_FW_F7_V1.15.0\Utilities\CPU`
+
+- 將`USE_IDLE_HOOK`與`USE_TICK_HOOK`啟動
+
+![image-20191104142512010](pic/STM32/image-20191104142512010.png)
+
+- 依照`cpu_utils.c`中的說明到`FreeRTOSConfig.h`增加
+
+![image-20191104142911913](pic/STM32/image-20191104142911913.png)
+
+```c++
+FreeRTOSConfig.h
+...
+    
+/* USER CODE BEGIN Defines */   	      
+#define traceTASK_SWITCHED_IN()  extern void StartIdleMonitor(void); \
+                                     StartIdleMonitor()
+#define traceTASK_SWITCHED_OUT() extern void EndIdleMonitor(void); \
+                                     EndIdleMonitor()
+/* USER CODE END Defines */ 
+```
+
+- 一個形態上的錯誤
+
+```c++
+//xTaskHandle    xIdleHandle = NULL; /error
+void*    xIdleHandle = NULL;
+```
+
+---
+
+### lwip
+
+用MXCube產生出來的樣板
+
+沒有FreeRTOS時，需要在while loop中呼叫`MX_LWIP_Process()`
+
+有FreeRTOS時樣板可以直接用，但不穩定
+
+
+
+
 
 # [Home](./Home)
