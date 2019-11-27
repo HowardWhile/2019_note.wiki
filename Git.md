@@ -18,5 +18,37 @@
 
 用Chrome裝Github Toc插件吧
 
+# smart git在ubuntu上安裝
+
+```shell
+sudo add-apt-repository ppa:eugenesan/ppa
+sudo apt-get update
+sudo apt-get install smartgit
+smartgit
+```
+
+
+
+java 8 
+
+```shell
+sudo apt update
+sudo apt install openjdk-8-jdk openjdk-8-jre
+```
+
+```shell
+# code /etc/environment
+JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/"
+JRE_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre"
+```
+
+```shell
+reboot
+```
+
+
+
+
+
 # [Home](./Home)
 
