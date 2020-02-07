@@ -2,9 +2,9 @@
 
 我把2019年的筆記通通放在這裡
 
-[Typora](./2019/Typora.md)
+[Typora](./Typora)
 
-[Turtlebot3](./2019/Turtlebot3)
+[Turtlebot3](./Turtlebot3)
 
 [Raspberry Pi](./Raspberry-pi)
 
