@@ -2,9 +2,9 @@
 
 我把2019年的筆記通通放在這裡
 
-[Typora](./Typora)
+[Typora](./2019/Typora)
 
-[Turtlebot3](./Turtlebot3)
+[Turtlebot3](./2019/Turtlebot3)
 
 [Raspberry Pi](./Raspberry-pi)
 
@@ -29,6 +29,8 @@
 [Git多工](./Git_03_merge)
 
 [Git疑難雜症](./Git)
+
+[Git Server](./Git_Server.md)
 
 ---
 
